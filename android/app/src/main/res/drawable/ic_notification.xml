@@ -1,0 +1,15 @@
+<!-- L'arbre d'ouvertures du logo, en silhouette blanche : Android ignore les couleurs. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M12,19V7M12,13.5C12,11 7,11 6.2,7.8M12,13.5C12,11.8 16,11 17.2,8.4"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,17a2.4,2.4 0,1 0,0.01 0zM6,5a2,2 0,1 0,0.01 0zM12,3a2,2 0,1 0,0.01 0zM18,3.8a2.7,2.7 0,1 0,0.01 0z" />
+</vector>

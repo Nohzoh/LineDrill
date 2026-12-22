@@ -2,8 +2,11 @@ import 'package:dartchess/dartchess.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../app/drill_controller.dart';
 import '../app/providers.dart';
+import '../app/reminders.dart';
 import '../core/game_record.dart';
+import 'home_view.dart';
 import 'import_screen.dart';
 import 'play_view.dart';
 import 'repertoire_view.dart';
@@ -11,7 +14,12 @@ import 'settings_screen.dart';
 import 'tree_view.dart';
 import 'weak_lines_view.dart';
 
-/// Écran principal : filtres communs et onglets Arbre, Points faibles, Répertoire, Jouer.
+/// Onglets de l'écran principal.
+enum HomeTab { home, tree, weakLines, repertoire, play }
+
+/// Écran principal : onglets Accueil, Arbre, Points faibles, Répertoire, Jouer.
+///
+/// Les filtres couleur et cadence sont communs aux trois onglets du milieu.
 class HomeShell extends ConsumerStatefulWidget {
   const HomeShell({super.key});
 
@@ -20,35 +28,67 @@ class HomeShell extends ConsumerStatefulWidget {
 }
 
 class _HomeShellState extends ConsumerState<HomeShell> {
-  int _tab = 0;
+  HomeTab _tab = HomeTab.home;
+  late final AppLifecycleListener _lifecycle;
+
+  @override
+  void initState() {
+    super.initState();
+    _lifecycle = AppLifecycleListener(
+      onResume: () {
+        // L'appli a pu rester ouverte plusieurs jours : ce qui est à revoir a changé.
+        ref.invalidate(dueProvider);
+        ref.invalidate(trainingStatusProvider);
+      },
+      onHide: _updateReminders,
+    );
+    WidgetsBinding.instance.addPostFrameCallback((_) => _updateReminders());
+  }
+
+  @override
+  void dispose() {
+    _lifecycle.dispose();
+    super.dispose();
+  }
+
+  /// Un rappel manqué n'est jamais une raison de gêner l'utilisateur.
+  Future<void> _updateReminders() async {
+    try {
+      await ref.read(remindersProvider.notifier).reschedule();
+    } catch (e) {
+      debugPrint('Rappels non programmés : $e');
+    }
+  }
+
+  void _open(HomeTab tab) => setState(() => _tab = tab);
 
   @override
   Widget build(BuildContext context) {
     final gamesState = ref.watch(gamesProvider).value;
     final line = ref.watch(lineProvider);
-    final canPop = _tab == 0 && line.isEmpty;
 
     return PopScope(
-      canPop: canPop,
+      canPop: _tab == HomeTab.home,
       onPopInvokedWithResult: (didPop, _) {
         if (didPop) return;
-        if (_tab != 0) {
-          setState(() => _tab = 0);
-        } else {
+        if (_tab == HomeTab.tree && line.isNotEmpty) {
           ref.read(lineProvider.notifier).set(line.sublist(0, line.length - 1));
+        } else {
+          _open(HomeTab.home);
         }
       },
       child: Scaffold(
         appBar: AppBar(
           title: const Text('LineDrill'),
           actions: [
-            IconButton(
-              tooltip: 'Importer',
-              icon: const Icon(Icons.sync),
-              onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
-                builder: (_) => ImportScreen(initialUsername: gamesState?.username),
-              )),
-            ),
+            if (!ref.watch(exampleProvider))
+              IconButton(
+                tooltip: 'Importer',
+                icon: const Icon(Icons.sync),
+                onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                  builder: (_) => ImportScreen(initialUsername: gamesState?.username),
+                )),
+              ),
             IconButton(
               tooltip: 'Réglages',
               icon: const Icon(Icons.settings_outlined),
@@ -60,14 +100,18 @@ class _HomeShellState extends ConsumerState<HomeShell> {
         ),
         body: Column(
           children: [
-            if (_tab != 3) const _Filters(),
+            if (_tab != HomeTab.home && _tab != HomeTab.play) const _Filters(),
             Expanded(
               child: IndexedStack(
-                index: _tab,
+                index: _tab.index,
                 children: [
+                  HomeView(
+                    onOpenTree: () => _open(HomeTab.tree),
+                    onPlay: () => _open(HomeTab.play),
+                  ),
                   const TreeView(),
-                  WeakLinesView(onOpenInTree: () => setState(() => _tab = 0)),
-                  RepertoireView(onOpenInTree: () => setState(() => _tab = 0)),
+                  WeakLinesView(onOpenInTree: () => _open(HomeTab.tree)),
+                  RepertoireView(onOpenInTree: () => _open(HomeTab.tree)),
                   const PlayView(),
                 ],
               ),
@@ -75,9 +119,10 @@ class _HomeShellState extends ConsumerState<HomeShell> {
           ],
         ),
         bottomNavigationBar: NavigationBar(
-          selectedIndex: _tab,
-          onDestinationSelected: (i) => setState(() => _tab = i),
+          selectedIndex: _tab.index,
+          onDestinationSelected: (i) => _open(HomeTab.values[i]),
           destinations: const [
+            NavigationDestination(icon: Icon(Icons.home_outlined), label: 'Accueil'),
             NavigationDestination(icon: Icon(Icons.account_tree_outlined), label: 'Arbre'),
             NavigationDestination(icon: Icon(Icons.trending_down), label: 'Points faibles'),
             NavigationDestination(icon: Icon(Icons.star_outline), label: 'Répertoire'),

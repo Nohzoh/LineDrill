@@ -6,6 +6,10 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../app/board_style.dart';
 import '../app/providers.dart';
+import '../app/reminders.dart';
+import '../core/reminders.dart';
+import 'drill_screen.dart';
+import 'format.dart';
 
 /// Page de création d'un jeton Lichess, sans permission cochée.
 final _tokenUrl = Uri.parse('https://lichess.org/account/oauth/token/create?description=LineDrill');
@@ -49,6 +53,10 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
       body: ListView(
         padding: const EdgeInsets.all(24),
         children: [
+          if (!ref.watch(exampleProvider)) ...[
+            const _RemindersSection(),
+            const SizedBox(height: 32),
+          ],
           const _BoardSection(),
           const SizedBox(height: 32),
           Text('Explorateur Lichess', style: theme.textTheme.titleMedium),
@@ -88,6 +96,54 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           FilledButton(onPressed: _save, child: const Text('Enregistrer')),
         ],
       ),
+    );
+  }
+}
+
+/// Rappels d'entraînement : activés ou non, délai et heure.
+class _RemindersSection extends ConsumerWidget {
+  const _RemindersSection();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final settings = ref.watch(remindersProvider).value ?? const ReminderSettings();
+    final notifier = ref.read(remindersProvider.notifier);
+    final theme = Theme.of(context);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          title: Text('Rappels d\'entraînement', style: theme.textTheme.titleMedium),
+          subtitle: const Text('Quand tu n\'es pas venu depuis un moment et que des coups sont à revoir. '
+              'Trois au plus, puis plus rien jusqu\'à ton retour.'),
+          value: settings.enabled,
+          onChanged: (on) => on ? enableReminders(context, ref) : notifier.disable(),
+        ),
+        if (settings.enabled) ...[
+          const SizedBox(height: 8),
+          SegmentedButton<ReminderPace>(
+            segments: [
+              for (final p in ReminderPace.values) ButtonSegment(value: p, label: Text(p.label)),
+            ],
+            selected: {settings.pace},
+            onSelectionChanged: (s) => notifier.setPace(s.first),
+          ),
+          ListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('Heure'),
+            subtitle: const Text('À quelques minutes près'),
+            trailing: Text(hourLabel(settings.minuteOfDay), style: theme.textTheme.titleMedium),
+            onTap: () async {
+              final picked = await showTimePicker(
+                context: context,
+                initialTime: TimeOfDay(hour: settings.minuteOfDay ~/ 60, minute: settings.minuteOfDay % 60),
+              );
+              if (picked != null) await notifier.setMinuteOfDay(picked.hour * 60 + picked.minute);
+            },
+          ),
+        ],
+      ],
     );
   }
 }

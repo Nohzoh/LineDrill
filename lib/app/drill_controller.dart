@@ -47,6 +47,43 @@ final dueProvider = Provider<List<RepertoireEntry>>((ref) {
   );
 });
 
+/// Où en est l'entraînement, les deux couleurs réunies.
+class TrainingStatus {
+  const TrainingStatus({required this.due, required this.next, required this.mastered, required this.total});
+
+  /// Coups à revoir maintenant, par couleur.
+  final Map<Side, int> due;
+
+  /// Prochaine révision prévue, si rien n'est à revoir.
+  final DateTime? next;
+
+  final int mastered;
+  final int total;
+
+  int get dueTotal => due.values.fold(0, (a, b) => a + b);
+}
+
+/// `null` tant que le répertoire charge.
+final trainingStatusProvider = Provider<TrainingStatus?>((ref) {
+  final repertoire = ref.watch(repertoireProvider).value;
+  final deck = ref.watch(deckProvider).value;
+  if (repertoire == null || deck == null) return null;
+  final now = ref.watch(clockProvider)();
+  final entries = repertoire.entries.toList();
+  final nexts = [
+    for (final color in Side.values) ?nextDue(repertoire, deck, color: color, now: now),
+  ]..sort();
+  return TrainingStatus(
+    due: {
+      for (final color in Side.values)
+        color: dueEntries(repertoire, deck, color: color, now: now, limit: entries.length).length,
+    },
+    next: nexts.firstOrNull,
+    mastered: entries.where((e) => deck.isMastered(e.id)).length,
+    total: entries.length,
+  );
+});
+
 enum DrillFeedback {
   none,
   correct,

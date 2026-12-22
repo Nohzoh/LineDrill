@@ -1,6 +1,7 @@
 import 'dart:io';
 
-import 'package:dartchess/dartchess.dart';
+import 'package:dartchess/dartchess.dart' hide File;
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:path_provider/path_provider.dart';
 
@@ -18,8 +19,49 @@ import '../data/repertoire_store.dart';
 /// Dossier privé de l'appli, où vivent parties, répertoire et réglages.
 final appDirProvider = FutureProvider<Directory>((ref) => getApplicationSupportDirectory());
 
+/// Mode exemple : parties fictives, pour essayer l'appli sans compte.
+///
+/// Il vit dans son propre sous-dossier : rien de ce qu'on y fait (répertoire,
+/// révisions, réglages) ne touche aux vraies données.
+class ExampleNotifier extends Notifier<bool> {
+  static const username = 'Exemple';
+
+  @override
+  bool build() => false;
+
+  Future<Directory> _dir() async => Directory('${(await ref.read(appDirProvider.future)).path}/example');
+
+  /// Repart d'un exemple neuf à chaque ouverture.
+  Future<void> open() async {
+    final pgn = await rootBundle.loadString('assets/example.pgn');
+    final dir = await _dir();
+    if (dir.existsSync()) dir.deleteSync(recursive: true);
+    Directory('${dir.path}/pgn').createSync(recursive: true);
+    File('${dir.path}/username.txt').writeAsStringSync(username);
+    File('${dir.path}/pgn/2026-11.pgn').writeAsStringSync(pgn);
+    _switch(true);
+  }
+
+  void close() => _switch(false);
+
+  void _switch(bool example) {
+    ref.invalidate(filterProvider);
+    ref.invalidate(lineProvider);
+    state = example;
+  }
+}
+
+final exampleProvider = NotifierProvider<ExampleNotifier, bool>(ExampleNotifier.new);
+
+/// Dossier des données affichées : celui de l'appli, ou celui de l'exemple.
+final dataDirProvider = FutureProvider<Directory>((ref) async {
+  final example = ref.watch(exampleProvider);
+  final root = await ref.watch(appDirProvider.future);
+  return example ? Directory('${root.path}/example') : root;
+});
+
 final importServiceProvider = FutureProvider<ImportService>((ref) async {
-  final dir = await ref.watch(appDirProvider.future);
+  final dir = await ref.watch(dataDirProvider.future);
   final client = ChessComClient();
   ref.onDispose(client.close);
   return ImportService(client, GameStore(dir));
@@ -83,6 +125,28 @@ final treeProvider = Provider<OpeningTree?>((ref) {
   return OpeningTree.build(games, ref.watch(filterProvider));
 });
 
+/// Arbre de toutes mes parties avec une couleur, sans filtre de cadence.
+final fullTreeProvider = Provider.family<OpeningTree?, Side>((ref, color) {
+  final games = ref.watch(gamesProvider).value?.games;
+  return games == null ? null : OpeningTree.build(games, GameFilter(color: color));
+});
+
+/// Ma ligne la plus coûteuse, toutes couleurs confondues, avec sa position.
+final worstLineProvider = Provider<({Side color, WeakLine line, OpeningTree tree})?>((ref) {
+  ({Side color, WeakLine line, OpeningTree tree})? worst;
+  for (final color in Side.values) {
+    final tree = ref.watch(fullTreeProvider(color));
+    if (tree == null) continue;
+    for (final line in weakLines(tree)) {
+      // Le tout premier coup adverse (1.d4) est trop vague pour s'y entraîner.
+      if (line.line.length < 2) continue;
+      if (worst == null || line.cost > worst.line.cost) worst = (color: color, line: line, tree: tree);
+      break;
+    }
+  }
+  return worst;
+});
+
 /// Ligne affichée dans l'arbre, en SAN depuis la position initiale.
 class LineNotifier extends Notifier<List<String>> {
   @override
@@ -100,7 +164,7 @@ final weakLinesProvider = Provider<List<WeakLine>>((ref) {
 });
 
 final repertoireStoreProvider = FutureProvider<RepertoireStore>(
-  (ref) async => RepertoireStore(await ref.watch(appDirProvider.future)),
+  (ref) async => RepertoireStore(await ref.watch(dataDirProvider.future)),
 );
 
 /// Répertoire de l'utilisateur, enregistré à chaque modification.

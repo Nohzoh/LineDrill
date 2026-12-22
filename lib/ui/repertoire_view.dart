@@ -169,7 +169,7 @@ class _DrillPanel extends ConsumerWidget {
       final next = repertoire == null || deck == null
           ? null
           : nextDue(repertoire, deck, color: ref.watch(filterProvider).color, now: now);
-      if (next != null) subtitle = 'Tout est à jour. Prochaine révision ${_when(next.toLocal(), now)}.';
+      if (next != null) subtitle = 'Tout est à jour. Prochaine révision ${relativeDay(next.toLocal(), now)}.';
     }
     return Card(
       margin: const EdgeInsets.fromLTRB(12, 0, 12, 8),
@@ -206,17 +206,4 @@ class _DrillPanel extends ConsumerWidget {
       ),
     );
   }
-}
-
-/// « dans 2 h », « demain », « le 12/11 ».
-String _when(DateTime date, DateTime now) {
-  final local = now.toLocal();
-  final diff = date.difference(local);
-  if (diff.inMinutes < 60) return 'dans ${diff.inMinutes.clamp(1, 59)} min';
-  final today = DateTime(local.year, local.month, local.day);
-  final day = DateTime(date.year, date.month, date.day);
-  final days = day.difference(today).inDays;
-  if (days == 0) return 'dans ${diff.inHours} h';
-  if (days == 1) return 'demain';
-  return 'le ${date.day.toString().padLeft(2, '0')}/${date.month.toString().padLeft(2, '0')}';
 }

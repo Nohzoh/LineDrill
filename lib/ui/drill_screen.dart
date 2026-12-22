@@ -8,6 +8,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../app/board_style.dart';
 import '../app/drill_controller.dart';
 import '../app/providers.dart';
+import '../app/reminders.dart';
 import '../core/drill.dart';
 import 'format.dart';
 
@@ -254,8 +255,10 @@ class _Summary extends ConsumerWidget {
         ),
         const SizedBox(height: 12),
         if (total > 0)
-          Text('${state.correct} justes sur $total · les lignes ratées reviendront bientôt.'),
+          Text('${state.correct} justes sur $total'
+              '${state.wrong == 0 ? '. Sans faute !' : ' · les lignes ratées reviendront bientôt.'}'),
         const SizedBox(height: 24),
+        if (total > 0) const _ReminderOffer(),
         FilledButton(
           onPressed: () => Navigator.of(context).pop(),
           child: const Text('Terminer'),
@@ -263,4 +266,59 @@ class _Summary extends ConsumerWidget {
       ],
     );
   }
+}
+
+/// Propose les rappels une seule fois, après une première séance : c'est le
+/// moment où l'on sait à quoi ils serviraient.
+class _ReminderOffer extends ConsumerWidget {
+  const _ReminderOffer();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final settings = ref.watch(remindersProvider).value;
+    if (settings == null || settings.enabled || settings.proposed || ref.watch(exampleProvider)) {
+      return const SizedBox.shrink();
+    }
+    final notifier = ref.read(remindersProvider.notifier);
+    return Card(
+      margin: const EdgeInsets.only(bottom: 16),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(20, 16, 12, 8),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('Te prévenir quand des coups sont à revoir ?', style: Theme.of(context).textTheme.titleMedium),
+            const SizedBox(height: 6),
+            const Text(
+              'Seulement si tu n\'as pas ouvert l\'appli depuis deux jours et qu\'il y a vraiment '
+              'quelque chose à revoir. Après trois rappels sans réponse, LineDrill se tait.',
+            ),
+            const SizedBox(height: 4),
+            Wrap(
+              alignment: WrapAlignment.end,
+              spacing: 8,
+              children: [
+                TextButton(onPressed: notifier.dismiss, child: const Text('Non merci')),
+                FilledButton.tonal(
+                  onPressed: () => enableReminders(context, ref),
+                  child: const Text('Me prévenir'),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Active les rappels, et explique quoi faire si Android les refuse.
+Future<void> enableReminders(BuildContext context, WidgetRef ref) async {
+  final granted = await ref.read(remindersProvider.notifier).enable();
+  if (!context.mounted) return;
+  ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+    content: Text(granted
+        ? 'Rappels activés. Tu peux les régler dans les réglages.'
+        : 'Android bloque les notifications de LineDrill. Autorise-les dans les réglages du téléphone.'),
+  ));
 }

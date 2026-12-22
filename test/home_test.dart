@@ -67,6 +67,8 @@ void main() {
       child: const MaterialApp(home: HomeShell()),
     ));
     await _settle(tester);
+    await tester.tap(find.text('Arbre'));
+    await _settle(tester);
   }
 
   testWidgets('affiche les coups et navigue dans l\'arbre', (tester) async {
@@ -161,6 +163,8 @@ void repertoireTests() {
       overrides: [gamesProvider.overrideWith(_WeakGames.new), _tmpDir()],
       child: const MaterialApp(home: HomeShell()),
     ));
+    await _settle(tester);
+    await tester.tap(find.text('Arbre'));
     await _settle(tester);
 
     await tester.tap(find.text('1. e4'));

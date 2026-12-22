@@ -11,9 +11,13 @@ LineDrill importe tes parties, construit l'arbre de tes ouvertures avec ton scor
 3. **Répertoire** : un coup de référence par position, aide de l'explorateur Lichess (base maîtres), détection des déviations.
 4. **Entraînement** : répétition espacée, mode apprentissage (sans chrono) et mode réflexe (chrono par coup).
 
+Au premier lancement, un exemple avec des parties fictives permet d'essayer sans compte. L'accueil montre ensuite quoi faire maintenant, le point faible le plus coûteux et la progression.
+
+Des rappels d'entraînement existent, désactivés par défaut : seulement après une absence, seulement s'il y a des coups à revoir, et trois au plus. Tout se passe sur le téléphone.
+
 ## Stack
 
-Flutter · `chessground` · `dartchess` · `multistockfish` (Stockfish 19) · `fsrs` · `http` · Riverpod · stockage local en fichiers.
+Flutter · `chessground` · `dartchess` · `multistockfish` (Stockfish 19) · `fsrs` · `flutter_local_notifications` · `http` · Riverpod · stockage local en fichiers.
 
 ## Statut
 

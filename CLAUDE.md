@@ -17,6 +17,7 @@ Appli Android Flutter d'entraînement aux ouvertures d'échecs, basée sur les p
 | Réseau | `http` |
 | Répétition espacée | FSRS (paquet `fsrs`) |
 | État | Riverpod |
+| Rappels | `flutter_local_notifications` 22 (la 23 exige le SDK Android 37), alarmes inexactes : pas de permission d'alarme exacte |
 
 ## Données Chess.com
 
@@ -63,6 +64,13 @@ Appli Android Flutter d'entraînement aux ouvertures d'échecs, basée sur les p
    - Séance : `lib/app/drill_controller.dart`, écran `lib/ui/drill_screen.dart`.
 5. Préparation automatique du répertoire (`lib/core/repertoire_builder.dart`, `lib/app/builder_controller.dart`, `lib/ui/builder_screen.dart`, bouton dans l'onglet Répertoire) : parcours en largeur de l'arbre filtré ; dans chaque position atteinte ≥ 3 fois où c'est à moi de jouer, mon coup le plus joué est jugé par `judgeMove` → gardé (bon), « à vérifier » (imprécision, ou erreur qui laisse encore ≥ +2), « corrigé » (erreur/gaffe → meilleur coup). Réponses adverses suivies si ≥ 3 parties ; profondeur max 14 demi-coups ; une ligne corrigée par un coup jamais joué s'arrête. Rien n'est enregistré sans validation ; les propositions qui diffèrent d'un coup de référence existant sont décochées par défaut. Rapport console : `dart run tool/build_repertoire_report.dart <pgn> <pseudo> <stockfish> [white|black]` (~30 s par couleur sur octobre).
 
+## Accueil, exemple et rappels
+
+- Premier lancement : `WelcomeScreen` (pseudo, ou exemple). Ensuite `HomeShell` s'ouvre sur l'onglet Accueil (`home_view`) : une seule action à faire (`trainingStatusProvider`), la ligne la plus coûteuse toutes couleurs confondues (`worstLineProvider`), les résultats, la part de coups acquis (`DrillDeck.isMastered` : 7 jours ou plus entre deux révisions).
+- Mode exemple (`exampleProvider`) : parties fictives de `assets/example.pgn`, générées par `dart run tool/build_example.dart`. Il vit dans le sous-dossier `example/`, recréé à chaque ouverture. Tout stockage doit passer par `dataDirProvider`, jamais par `appDirProvider`, sinon l'exemple écrirait dans les vraies données.
+- Rappels : `planReminders` (`lib/core/reminders.dart`, Dart pur) calcule à l'avance les rappels d'une absence, car les dates de révision sont déjà connues. `lib/app/reminders.dart` les programme. Recalculés à l'ouverture, à la mise en arrière-plan et à chaque changement de réglage (clé `reminders`).
+- Règles à garder : désactivés par défaut, proposés une seule fois après une première séance, au moins 3 coups à revoir, 3 rappels au plus puis silence, jamais la réponse dans le texte, jamais en mode exemple. Pas de série de jours à ne pas casser ni de message culpabilisant.
+
 ## Données de référence (octobre 2026, pseudo Lappeau)
 
 Pour valider les jalons 1 et 2 : 1 322 parties, toutes en bullet 1+0, score global 50,6 % (Blancs 48,5 %, Noirs 52,6 %).
@@ -83,8 +91,8 @@ Lignes faibles attendues :
 - `lib/core/` : modèle et logique pure (`game_record`, `pgn_import`, `opening_tree`, `weak_lines`, `repertoire`).
 - `lib/data/` : client Chess.com, stockage des PGN, service d'import, client explorateur Lichess, stockage du répertoire et du jeton.
 - `lib/app/providers.dart` : providers Riverpod. `lib/app/board_style.dart` : apparence de l'échiquier (par défaut vert + pièces Staunty, proche de Chess.com ; jeux de pièces libres de chessground uniquement, ne pas copier les pièces propriétaires de Chess.com), stockée dans `settings.json` (clé `board`). Couleur et niveau de la partie corrigée : `playSetupProvider`, clé `play`.
-- `lib/ui/` : `home_shell` (filtres + onglets Arbre / Points faibles / Répertoire / Jouer), `play_view` (partie corrigée), `builder_screen` (préparation automatique), `explanation_view` (explications partagées), `tree_view` (étoile = coup de référence), `weak_lines_view`, `repertoire_view`, `explorer_sheet`, `games_sheet` (parties d'une ligne, liens Chess.com), `import_screen`, `settings_screen`.
-- Tests widget : le dossier de l'appli est remplacé par un dossier temporaire (`appDirProvider`) ; laisser finir les entrées-sorties avec `tester.runAsync` avant `pumpAndSettle`. Ne pas attendre une méthode de notifier qui fait `await future` à l'intérieur de `runAsync` (blocage) : la lancer avec `unawaited` puis faire avancer les zones.
+- `lib/ui/` : `welcome_screen` (premier lancement), `home_shell` (filtres + onglets Accueil / Arbre / Points faibles / Répertoire / Jouer), `home_view` (accueil), `theme`, `play_view` (partie corrigée), `builder_screen` (préparation automatique), `explanation_view` (explications partagées), `tree_view` (étoile = coup de référence), `weak_lines_view`, `repertoire_view`, `explorer_sheet`, `games_sheet` (parties d'une ligne, liens Chess.com), `import_screen`, `settings_screen`.
+- Tests widget : remplacer `reminderSchedulerProvider` si le test active les rappels ; attendre avec des `pump` et non `pumpAndSettle` tant qu'un indicateur de chargement tourne (`test/welcome_test.dart`). Le dossier de l'appli est remplacé par un dossier temporaire (`appDirProvider`) ; laisser finir les entrées-sorties avec `tester.runAsync` avant `pumpAndSettle`. Ne pas attendre une méthode de notifier qui fait `await future` à l'intérieur de `runAsync` (blocage) : la lancer avec `unawaited` puis faire avancer les zones.
 - Test sur données réelles : `LINEDRILL_REF_PGN=chemin/du/pgn flutter test` (ignoré sinon). L'arbre fusionne les transpositions, donc certains comptes dépassent ceux du tableau ci-dessus (ex. Noirs 4.d4 c6 : 30 parties, 42 %).
 
 ## Conventions

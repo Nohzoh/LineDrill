@@ -1,0 +1,2120 @@
+[White "Adversaire 1"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.01"]
+[TimeControl "300"]
+[WhiteElo "1219"]
+[BlackElo "1181"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 8. Qa6 e5 1-0
+
+[White "Adversaire 2"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.01"]
+[TimeControl "300"]
+[WhiteElo "1192"]
+[BlackElo "1184"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 0-1
+
+[White "Adversaire 3"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.01"]
+[TimeControl "300"]
+[WhiteElo "1125"]
+[BlackElo "1189"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 8. Nbd2 b6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 4"]
+[Result "0-1"]
+[UTCDate "2026.09.02"]
+[TimeControl "300"]
+[WhiteElo "1183"]
+[BlackElo "1278"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O 0-1
+
+[White "Adversaire 5"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.02"]
+[TimeControl "300"]
+[WhiteElo "1149"]
+[BlackElo "1187"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 0-1
+
+[White "Exemple"]
+[Black "Adversaire 6"]
+[Result "1-0"]
+[UTCDate "2026.09.03"]
+[TimeControl "300"]
+[WhiteElo "1199"]
+[BlackElo "1167"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 1-0
+
+[White "Adversaire 7"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.03"]
+[TimeControl "300"]
+[WhiteElo "1280"]
+[BlackElo "1195"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ 1-0
+
+[White "Exemple"]
+[Black "Adversaire 8"]
+[Result "1-0"]
+[UTCDate "2026.09.03"]
+[TimeControl "300"]
+[WhiteElo "1185"]
+[BlackElo "1176"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 Na5 8. Bb5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 9"]
+[Result "0-1"]
+[UTCDate "2026.09.04"]
+[TimeControl "300"]
+[WhiteElo "1192"]
+[BlackElo "1242"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 Nbd7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 10"]
+[Result "1-0"]
+[UTCDate "2026.09.04"]
+[TimeControl "300"]
+[WhiteElo "1200"]
+[BlackElo "1273"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 1-0
+
+[White "Exemple"]
+[Black "Adversaire 11"]
+[Result "1/2-1/2"]
+[UTCDate "2026.09.05"]
+[TimeControl "300"]
+[WhiteElo "1185"]
+[BlackElo "1132"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 12"]
+[Result "1-0"]
+[UTCDate "2026.09.05"]
+[TimeControl "300"]
+[WhiteElo "1202"]
+[BlackElo "1131"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 Na5 1-0
+
+[White "Adversaire 13"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.05"]
+[TimeControl "300"]
+[WhiteElo "1184"]
+[BlackElo "1186"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 Nxd5 1-0
+
+[White "Adversaire 14"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.06"]
+[TimeControl "300"]
+[WhiteElo "1124"]
+[BlackElo "1189"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 1-0
+
+[White "Exemple"]
+[Black "Adversaire 15"]
+[Result "0-1"]
+[UTCDate "2026.09.06"]
+[TimeControl "300"]
+[WhiteElo "1193"]
+[BlackElo "1238"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 b5 6. f3 Nd7 7. h4 h5 8. Nh3 Bb7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 16"]
+[Result "0-1"]
+[UTCDate "2026.09.07"]
+[TimeControl "300"]
+[WhiteElo "1195"]
+[BlackElo "1139"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Nd5 Qd8 0-1
+
+[White "Adversaire 17"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.07"]
+[TimeControl "300"]
+[WhiteElo "1291"]
+[BlackElo "1196"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 18"]
+[Result "0-1"]
+[UTCDate "2026.09.07"]
+[TimeControl "300"]
+[WhiteElo "1192"]
+[BlackElo "1287"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 0-1
+
+[White "Adversaire 19"]
+[Black "Exemple"]
+[Result "1/2-1/2"]
+[UTCDate "2026.09.08"]
+[TimeControl "300"]
+[WhiteElo "1295"]
+[BlackElo "1202"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 20"]
+[Result "0-1"]
+[UTCDate "2026.09.08"]
+[TimeControl "300"]
+[WhiteElo "1199"]
+[BlackElo "1185"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 21"]
+[Result "1-0"]
+[UTCDate "2026.09.09"]
+[TimeControl "300"]
+[WhiteElo "1186"]
+[BlackElo "1134"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O 1-0
+
+[White "Adversaire 22"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.09"]
+[TimeControl "300"]
+[WhiteElo "1217"]
+[BlackElo "1194"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 0-1
+
+[White "Adversaire 23"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.09"]
+[TimeControl "300"]
+[WhiteElo "1268"]
+[BlackElo "1196"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 24"]
+[Result "1-0"]
+[UTCDate "2026.09.10"]
+[TimeControl "300"]
+[WhiteElo "1204"]
+[BlackElo "1168"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 1-0
+
+[White "Adversaire 25"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.10"]
+[TimeControl "300"]
+[WhiteElo "1127"]
+[BlackElo "1201"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 1-0
+
+[White "Adversaire 26"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.11"]
+[TimeControl "300"]
+[WhiteElo "1240"]
+[BlackElo "1201"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 0-1
+
+[White "Adversaire 27"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.11"]
+[TimeControl "300"]
+[WhiteElo "1149"]
+[BlackElo "1195"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 28"]
+[Result "0-1"]
+[UTCDate "2026.09.11"]
+[TimeControl "300"]
+[WhiteElo "1191"]
+[BlackElo "1280"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 0-1
+
+[White "Exemple"]
+[Black "Adversaire 29"]
+[Result "0-1"]
+[UTCDate "2026.09.12"]
+[TimeControl "300"]
+[WhiteElo "1196"]
+[BlackElo "1191"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4 c6 0-1
+
+[White "Exemple"]
+[Black "Adversaire 30"]
+[Result "1-0"]
+[UTCDate "2026.09.12"]
+[TimeControl "300"]
+[WhiteElo "1207"]
+[BlackElo "1280"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 31"]
+[Result "1/2-1/2"]
+[UTCDate "2026.09.13"]
+[TimeControl "300"]
+[WhiteElo "1198"]
+[BlackElo "1125"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 32"]
+[Result "1-0"]
+[UTCDate "2026.09.13"]
+[TimeControl "300"]
+[WhiteElo "1204"]
+[BlackElo "1139"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 33"]
+[Result "0-1"]
+[UTCDate "2026.09.13"]
+[TimeControl "300"]
+[WhiteElo "1198"]
+[BlackElo "1287"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 8. cxd4 0-1
+
+[White "Exemple"]
+[Black "Adversaire 34"]
+[Result "0-1"]
+[UTCDate "2026.09.14"]
+[TimeControl "300"]
+[WhiteElo "1192"]
+[BlackElo "1224"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 8. cxd4 Nge7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 35"]
+[Result "1-0"]
+[UTCDate "2026.09.14"]
+[TimeControl "300"]
+[WhiteElo "1189"]
+[BlackElo "1295"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 Na5 8. Be2 Bd7 1-0
+
+[White "Adversaire 36"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.15"]
+[TimeControl "300"]
+[WhiteElo "1231"]
+[BlackElo "1201"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 1-0
+
+[White "Adversaire 37"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.15"]
+[TimeControl "300"]
+[WhiteElo "1296"]
+[BlackElo "1195"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 8. Qa6 e5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 38"]
+[Result "0-1"]
+[UTCDate "2026.09.15"]
+[TimeControl "300"]
+[WhiteElo "1201"]
+[BlackElo "1163"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 Na5 8. Bb5 0-1
+
+[White "Exemple"]
+[Black "Adversaire 39"]
+[Result "0-1"]
+[UTCDate "2026.09.16"]
+[TimeControl "300"]
+[WhiteElo "1197"]
+[BlackElo "1226"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 40"]
+[Result "1-0"]
+[UTCDate "2026.09.16"]
+[TimeControl "300"]
+[WhiteElo "1208"]
+[BlackElo "1257"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 Na5 8. Bb5 a6 1-0
+
+[White "Adversaire 41"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.17"]
+[TimeControl "300"]
+[WhiteElo "1219"]
+[BlackElo "1201"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 0-1
+
+[White "Adversaire 42"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.17"]
+[TimeControl "300"]
+[WhiteElo "1248"]
+[BlackElo "1199"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 1-0
+
+[White "Adversaire 43"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.17"]
+[TimeControl "300"]
+[WhiteElo "1186"]
+[BlackElo "1210"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 1-0
+
+[White "Adversaire 44"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.18"]
+[TimeControl "300"]
+[WhiteElo "1188"]
+[BlackElo "1199"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 Nxd5 0-1
+
+[White "Exemple"]
+[Black "Adversaire 45"]
+[Result "1-0"]
+[UTCDate "2026.09.18"]
+[TimeControl "300"]
+[WhiteElo "1206"]
+[BlackElo "1224"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 46"]
+[Result "1-0"]
+[UTCDate "2026.09.19"]
+[TimeControl "300"]
+[WhiteElo "1210"]
+[BlackElo "1204"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 1-0
+
+[White "Adversaire 47"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.19"]
+[TimeControl "300"]
+[WhiteElo "1237"]
+[BlackElo "1193"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 0-1
+
+[White "Adversaire 48"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.19"]
+[TimeControl "300"]
+[WhiteElo "1132"]
+[BlackElo "1211"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 1-0
+
+[White "Adversaire 49"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.20"]
+[TimeControl "300"]
+[WhiteElo "1226"]
+[BlackElo "1199"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 8. Qa6 1-0
+
+[White "Adversaire 50"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.20"]
+[TimeControl "300"]
+[WhiteElo "1283"]
+[BlackElo "1193"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 51"]
+[Result "1-0"]
+[UTCDate "2026.09.21"]
+[TimeControl "300"]
+[WhiteElo "1209"]
+[BlackElo "1139"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 Na5 1-0
+
+[White "Adversaire 52"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.21"]
+[TimeControl "300"]
+[WhiteElo "1184"]
+[BlackElo "1202"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 0-1
+
+[White "Adversaire 53"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.21"]
+[TimeControl "300"]
+[WhiteElo "1226"]
+[BlackElo "1206"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 0-1
+
+[White "Exemple"]
+[Black "Adversaire 54"]
+[Result "0-1"]
+[UTCDate "2026.09.22"]
+[TimeControl "300"]
+[WhiteElo "1207"]
+[BlackElo "1180"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 d6 0-1
+
+[White "Adversaire 55"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.22"]
+[TimeControl "300"]
+[WhiteElo "1142"]
+[BlackElo "1209"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 56"]
+[Result "1-0"]
+[UTCDate "2026.09.23"]
+[TimeControl "300"]
+[WhiteElo "1213"]
+[BlackElo "1123"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 1-0
+
+[White "Exemple"]
+[Black "Adversaire 57"]
+[Result "0-1"]
+[UTCDate "2026.09.23"]
+[TimeControl "300"]
+[WhiteElo "1211"]
+[BlackElo "1253"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 b5 6. f3 Nd7 7. h4 0-1
+
+[White "Exemple"]
+[Black "Adversaire 58"]
+[Result "0-1"]
+[UTCDate "2026.09.23"]
+[TimeControl "300"]
+[WhiteElo "1209"]
+[BlackElo "1143"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 8. cxd4 Nge7 0-1
+
+[White "Adversaire 59"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.24"]
+[TimeControl "300"]
+[WhiteElo "1260"]
+[BlackElo "1197"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ 1-0
+
+[White "Exemple"]
+[Black "Adversaire 60"]
+[Result "1-0"]
+[UTCDate "2026.09.24"]
+[TimeControl "300"]
+[WhiteElo "1196"]
+[BlackElo "1173"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 8. cxd4 Nge7 1-0
+
+[White "Adversaire 61"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.25"]
+[TimeControl "300"]
+[WhiteElo "1240"]
+[BlackElo "1210"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 8. Qa6 e5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 62"]
+[Result "1-0"]
+[UTCDate "2026.09.25"]
+[TimeControl "300"]
+[WhiteElo "1213"]
+[BlackElo "1238"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O O-O 1-0
+
+[White "Adversaire 63"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.25"]
+[TimeControl "300"]
+[WhiteElo "1171"]
+[BlackElo "1202"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 0-1
+
+[White "Adversaire 64"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.26"]
+[TimeControl "300"]
+[WhiteElo "1170"]
+[BlackElo "1216"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 1-0
+
+[White "Exemple"]
+[Black "Adversaire 65"]
+[Result "1-0"]
+[UTCDate "2026.09.26"]
+[TimeControl "300"]
+[WhiteElo "1203"]
+[BlackElo "1270"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 1-0
+
+[White "Adversaire 66"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.27"]
+[TimeControl "300"]
+[WhiteElo "1120"]
+[BlackElo "1207"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 Be7 0-1
+
+[White "Adversaire 67"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.27"]
+[TimeControl "300"]
+[WhiteElo "1246"]
+[BlackElo "1200"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O Be7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 68"]
+[Result "0-1"]
+[UTCDate "2026.09.27"]
+[TimeControl "300"]
+[WhiteElo "1199"]
+[BlackElo "1265"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O O-O 0-1
+
+[White "Adversaire 69"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.28"]
+[TimeControl "300"]
+[WhiteElo "1129"]
+[BlackElo "1200"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 0-1
+
+[White "Exemple"]
+[Black "Adversaire 70"]
+[Result "0-1"]
+[UTCDate "2026.09.28"]
+[TimeControl "300"]
+[WhiteElo "1218"]
+[BlackElo "1252"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 0-1
+
+[White "Adversaire 71"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.29"]
+[TimeControl "300"]
+[WhiteElo "1227"]
+[BlackElo "1207"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 0-1
+
+[White "Adversaire 72"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.09.29"]
+[TimeControl "300"]
+[WhiteElo "1211"]
+[BlackElo "1206"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 8. Nbd2 b6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 73"]
+[Result "1-0"]
+[UTCDate "2026.09.29"]
+[TimeControl "300"]
+[WhiteElo "1202"]
+[BlackElo "1154"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4 1-0
+
+[White "Exemple"]
+[Black "Adversaire 74"]
+[Result "0-1"]
+[UTCDate "2026.09.30"]
+[TimeControl "300"]
+[WhiteElo "1215"]
+[BlackElo "1137"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 0-1
+
+[White "Adversaire 75"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.09.30"]
+[TimeControl "300"]
+[WhiteElo "1128"]
+[BlackElo "1217"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 0-1
+
+[White "Adversaire 76"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.01"]
+[TimeControl "300"]
+[WhiteElo "1158"]
+[BlackElo "1212"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 1-0
+
+[White "Adversaire 77"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.01"]
+[TimeControl "300"]
+[WhiteElo "1171"]
+[BlackElo "1213"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 1-0
+
+[White "Exemple"]
+[Black "Adversaire 78"]
+[Result "1-0"]
+[UTCDate "2026.10.01"]
+[TimeControl "300"]
+[WhiteElo "1204"]
+[BlackElo "1296"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 1-0
+
+[White "Adversaire 79"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.02"]
+[TimeControl "300"]
+[WhiteElo "1243"]
+[BlackElo "1212"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 80"]
+[Result "1-0"]
+[UTCDate "2026.10.02"]
+[TimeControl "300"]
+[WhiteElo "1215"]
+[BlackElo "1290"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 1-0
+
+[White "Adversaire 81"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.03"]
+[TimeControl "300"]
+[WhiteElo "1255"]
+[BlackElo "1215"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 8. Nbd2 b6 0-1
+
+[White "Adversaire 82"]
+[Black "Exemple"]
+[Result "1/2-1/2"]
+[UTCDate "2026.10.03"]
+[TimeControl "300"]
+[WhiteElo "1248"]
+[BlackElo "1210"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 8. Qa6 e5 1/2-1/2
+
+[White "Adversaire 83"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.03"]
+[TimeControl "300"]
+[WhiteElo "1254"]
+[BlackElo "1213"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 0-1
+
+[White "Adversaire 84"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.04"]
+[TimeControl "300"]
+[WhiteElo "1127"]
+[BlackElo "1211"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O 1-0
+
+[White "Exemple"]
+[Black "Adversaire 85"]
+[Result "0-1"]
+[UTCDate "2026.10.04"]
+[TimeControl "300"]
+[WhiteElo "1215"]
+[BlackElo "1164"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 86"]
+[Result "1-0"]
+[UTCDate "2026.10.05"]
+[TimeControl "300"]
+[WhiteElo "1208"]
+[BlackElo "1274"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 1-0
+
+[White "Exemple"]
+[Black "Adversaire 87"]
+[Result "1-0"]
+[UTCDate "2026.10.05"]
+[TimeControl "300"]
+[WhiteElo "1209"]
+[BlackElo "1126"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 d6 1-0
+
+[White "Adversaire 88"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.05"]
+[TimeControl "300"]
+[WhiteElo "1198"]
+[BlackElo "1218"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 1-0
+
+[White "Adversaire 89"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.06"]
+[TimeControl "300"]
+[WhiteElo "1150"]
+[BlackElo "1222"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O Be7 8. d3 1-0
+
+[White "Adversaire 90"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.06"]
+[TimeControl "300"]
+[WhiteElo "1279"]
+[BlackElo "1209"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 0-1
+
+[White "Exemple"]
+[Black "Adversaire 91"]
+[Result "1-0"]
+[UTCDate "2026.10.07"]
+[TimeControl "300"]
+[WhiteElo "1220"]
+[BlackElo "1238"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 1-0
+
+[White "Adversaire 92"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.07"]
+[TimeControl "300"]
+[WhiteElo "1156"]
+[BlackElo "1213"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 8. Nbd2 0-1
+
+[White "Exemple"]
+[Black "Adversaire 93"]
+[Result "0-1"]
+[UTCDate "2026.10.07"]
+[TimeControl "300"]
+[WhiteElo "1224"]
+[BlackElo "1242"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 94"]
+[Result "1-0"]
+[UTCDate "2026.10.08"]
+[TimeControl "300"]
+[WhiteElo "1216"]
+[BlackElo "1278"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 1-0
+
+[White "Exemple"]
+[Black "Adversaire 95"]
+[Result "1-0"]
+[UTCDate "2026.10.08"]
+[TimeControl "300"]
+[WhiteElo "1225"]
+[BlackElo "1273"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 1-0
+
+[White "Adversaire 96"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.09"]
+[TimeControl "300"]
+[WhiteElo "1132"]
+[BlackElo "1216"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 0-1
+
+[White "Adversaire 97"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.09"]
+[TimeControl "300"]
+[WhiteElo "1255"]
+[BlackElo "1225"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 0-1
+
+[White "Exemple"]
+[Black "Adversaire 98"]
+[Result "1-0"]
+[UTCDate "2026.10.09"]
+[TimeControl "300"]
+[WhiteElo "1211"]
+[BlackElo "1184"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 Na5 8. Be2 1-0
+
+[White "Adversaire 99"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.10"]
+[TimeControl "300"]
+[WhiteElo "1250"]
+[BlackElo "1214"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 0-1
+
+[White "Adversaire 100"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.10"]
+[TimeControl "300"]
+[WhiteElo "1283"]
+[BlackElo "1210"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 Nxd5 0-1
+
+[White "Exemple"]
+[Black "Adversaire 101"]
+[Result "0-1"]
+[UTCDate "2026.10.11"]
+[TimeControl "300"]
+[WhiteElo "1222"]
+[BlackElo "1168"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 Na5 0-1
+
+[White "Exemple"]
+[Black "Adversaire 102"]
+[Result "1-0"]
+[UTCDate "2026.10.11"]
+[TimeControl "300"]
+[WhiteElo "1225"]
+[BlackElo "1154"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 Na5 8. Bb5 a6 1-0
+
+[White "Adversaire 103"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.11"]
+[TimeControl "300"]
+[WhiteElo "1249"]
+[BlackElo "1208"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 0-1
+
+[White "Adversaire 104"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.12"]
+[TimeControl "300"]
+[WhiteElo "1261"]
+[BlackElo "1224"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 Be7 0-1
+
+[White "Adversaire 105"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.12"]
+[TimeControl "300"]
+[WhiteElo "1272"]
+[BlackElo "1213"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 Be7 8. Qxe5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 106"]
+[Result "1-0"]
+[UTCDate "2026.10.13"]
+[TimeControl "300"]
+[WhiteElo "1210"]
+[BlackElo "1133"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 d6 1-0
+
+[White "Adversaire 107"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.13"]
+[TimeControl "300"]
+[WhiteElo "1185"]
+[BlackElo "1222"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Bc4 d5 7. exd5 Bd6 8. d4 0-1
+
+[White "Adversaire 108"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.13"]
+[TimeControl "300"]
+[WhiteElo "1252"]
+[BlackElo "1212"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 0-1
+
+[White "Adversaire 109"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.14"]
+[TimeControl "300"]
+[WhiteElo "1231"]
+[BlackElo "1220"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 1-0
+
+[White "Adversaire 110"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.14"]
+[TimeControl "300"]
+[WhiteElo "1122"]
+[BlackElo "1213"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 111"]
+[Result "1-0"]
+[UTCDate "2026.10.15"]
+[TimeControl "300"]
+[WhiteElo "1227"]
+[BlackElo "1143"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 b5 6. f3 Nd7 7. h4 h5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 112"]
+[Result "1-0"]
+[UTCDate "2026.10.15"]
+[TimeControl "300"]
+[WhiteElo "1226"]
+[BlackElo "1174"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Nd5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 113"]
+[Result "1-0"]
+[UTCDate "2026.10.15"]
+[TimeControl "300"]
+[WhiteElo "1221"]
+[BlackElo "1178"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 Na5 8. Be2 1-0
+
+[White "Adversaire 114"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.16"]
+[TimeControl "300"]
+[WhiteElo "1154"]
+[BlackElo "1225"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 0-1
+
+[White "Adversaire 115"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.16"]
+[TimeControl "300"]
+[WhiteElo "1217"]
+[BlackElo "1223"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 8. Nbd2 b6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 116"]
+[Result "1-0"]
+[UTCDate "2026.10.17"]
+[TimeControl "300"]
+[WhiteElo "1221"]
+[BlackElo "1146"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Nd5 Qd8 1-0
+
+[White "Exemple"]
+[Black "Adversaire 117"]
+[Result "1-0"]
+[UTCDate "2026.10.17"]
+[TimeControl "300"]
+[WhiteElo "1226"]
+[BlackElo "1226"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 1-0
+
+[White "Adversaire 118"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.17"]
+[TimeControl "300"]
+[WhiteElo "1226"]
+[BlackElo "1222"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ 1-0
+
+[White "Adversaire 119"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.18"]
+[TimeControl "300"]
+[WhiteElo "1276"]
+[BlackElo "1217"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 0-1
+
+[White "Adversaire 120"]
+[Black "Exemple"]
+[Result "1/2-1/2"]
+[UTCDate "2026.10.18"]
+[TimeControl "300"]
+[WhiteElo "1153"]
+[BlackElo "1226"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 1/2-1/2
+
+[White "Adversaire 121"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.19"]
+[TimeControl "300"]
+[WhiteElo "1295"]
+[BlackElo "1219"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Bc4 d5 7. exd5 Bd6 8. d4 1-0
+
+[White "Exemple"]
+[Black "Adversaire 122"]
+[Result "0-1"]
+[UTCDate "2026.10.19"]
+[TimeControl "300"]
+[WhiteElo "1222"]
+[BlackElo "1246"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 0-1
+
+[White "Exemple"]
+[Black "Adversaire 123"]
+[Result "0-1"]
+[UTCDate "2026.10.19"]
+[TimeControl "300"]
+[WhiteElo "1218"]
+[BlackElo "1181"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Nd5 0-1
+
+[White "Exemple"]
+[Black "Adversaire 124"]
+[Result "0-1"]
+[UTCDate "2026.10.20"]
+[TimeControl "300"]
+[WhiteElo "1217"]
+[BlackElo "1292"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 125"]
+[Result "1-0"]
+[UTCDate "2026.10.20"]
+[TimeControl "300"]
+[WhiteElo "1220"]
+[BlackElo "1132"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 1-0
+
+[White "Exemple"]
+[Black "Adversaire 126"]
+[Result "1-0"]
+[UTCDate "2026.10.21"]
+[TimeControl "300"]
+[WhiteElo "1226"]
+[BlackElo "1271"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 1-0
+
+[White "Adversaire 127"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.21"]
+[TimeControl "300"]
+[WhiteElo "1239"]
+[BlackElo "1228"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 1-0
+
+[White "Exemple"]
+[Black "Adversaire 128"]
+[Result "0-1"]
+[UTCDate "2026.10.21"]
+[TimeControl "300"]
+[WhiteElo "1215"]
+[BlackElo "1176"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 b5 6. f3 Nd7 7. h4 h5 8. Nh3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 129"]
+[Result "0-1"]
+[UTCDate "2026.10.22"]
+[TimeControl "300"]
+[WhiteElo "1222"]
+[BlackElo "1164"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Nd5 0-1
+
+[White "Adversaire 130"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.22"]
+[TimeControl "300"]
+[WhiteElo "1251"]
+[BlackElo "1233"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O Be7 8. d3 1-0
+
+[White "Exemple"]
+[Black "Adversaire 131"]
+[Result "0-1"]
+[UTCDate "2026.10.23"]
+[TimeControl "300"]
+[WhiteElo "1234"]
+[BlackElo "1177"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 132"]
+[Result "1-0"]
+[UTCDate "2026.10.23"]
+[TimeControl "300"]
+[WhiteElo "1231"]
+[BlackElo "1136"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 Na5 8. Bb5 a6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 133"]
+[Result "1-0"]
+[UTCDate "2026.10.23"]
+[TimeControl "300"]
+[WhiteElo "1232"]
+[BlackElo "1190"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4 c6 1-0
+
+[White "Adversaire 134"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.24"]
+[TimeControl "300"]
+[WhiteElo "1224"]
+[BlackElo "1235"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 135"]
+[Result "1-0"]
+[UTCDate "2026.10.24"]
+[TimeControl "300"]
+[WhiteElo "1218"]
+[BlackElo "1215"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 136"]
+[Result "1-0"]
+[UTCDate "2026.10.25"]
+[TimeControl "300"]
+[WhiteElo "1227"]
+[BlackElo "1188"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O 1-0
+
+[White "Exemple"]
+[Black "Adversaire 137"]
+[Result "1-0"]
+[UTCDate "2026.10.25"]
+[TimeControl "300"]
+[WhiteElo "1226"]
+[BlackElo "1256"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 d6 1-0
+
+[White "Adversaire 138"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.25"]
+[TimeControl "300"]
+[WhiteElo "1164"]
+[BlackElo "1235"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 8. Qa6 e5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 139"]
+[Result "1/2-1/2"]
+[UTCDate "2026.10.26"]
+[TimeControl "300"]
+[WhiteElo "1229"]
+[BlackElo "1197"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 Na5 8. Be2 Bd7 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 140"]
+[Result "1-0"]
+[UTCDate "2026.10.26"]
+[TimeControl "300"]
+[WhiteElo "1233"]
+[BlackElo "1166"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 8. cxd4 Nge7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 141"]
+[Result "1-0"]
+[UTCDate "2026.10.27"]
+[TimeControl "300"]
+[WhiteElo "1227"]
+[BlackElo "1275"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 8. cxd4 Nge7 1-0
+
+[White "Adversaire 142"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.27"]
+[TimeControl "300"]
+[WhiteElo "1191"]
+[BlackElo "1225"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 1-0
+
+[White "Exemple"]
+[Black "Adversaire 143"]
+[Result "1-0"]
+[UTCDate "2026.10.27"]
+[TimeControl "300"]
+[WhiteElo "1225"]
+[BlackElo "1236"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 b5 6. f3 Nd7 7. h4 1-0
+
+[White "Exemple"]
+[Black "Adversaire 144"]
+[Result "1-0"]
+[UTCDate "2026.10.28"]
+[TimeControl "300"]
+[WhiteElo "1233"]
+[BlackElo "1285"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O 1-0
+
+[White "Adversaire 145"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.10.28"]
+[TimeControl "300"]
+[WhiteElo "1267"]
+[BlackElo "1236"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 Be7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 146"]
+[Result "1-0"]
+[UTCDate "2026.10.29"]
+[TimeControl "300"]
+[WhiteElo "1236"]
+[BlackElo "1154"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 Na5 8. Be2 Bd7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 147"]
+[Result "0-1"]
+[UTCDate "2026.10.29"]
+[TimeControl "300"]
+[WhiteElo "1228"]
+[BlackElo "1195"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 148"]
+[Result "0-1"]
+[UTCDate "2026.10.29"]
+[TimeControl "300"]
+[WhiteElo "1231"]
+[BlackElo "1147"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O 0-1
+
+[White "Exemple"]
+[Black "Adversaire 149"]
+[Result "1-0"]
+[UTCDate "2026.10.30"]
+[TimeControl "300"]
+[WhiteElo "1236"]
+[BlackElo "1265"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 150"]
+[Result "1-0"]
+[UTCDate "2026.10.30"]
+[TimeControl "300"]
+[WhiteElo "1238"]
+[BlackElo "1254"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 1-0
+
+[White "Adversaire 151"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.31"]
+[TimeControl "300"]
+[WhiteElo "1270"]
+[BlackElo "1232"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Bc4 d5 7. exd5 Bd6 8. d4 0-1
+
+[White "Exemple"]
+[Black "Adversaire 152"]
+[Result "0-1"]
+[UTCDate "2026.10.31"]
+[TimeControl "300"]
+[WhiteElo "1237"]
+[BlackElo "1268"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 0-1
+
+[White "Adversaire 153"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.10.31"]
+[TimeControl "300"]
+[WhiteElo "1174"]
+[BlackElo "1234"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 0-1
+
+[White "Adversaire 154"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.01"]
+[TimeControl "300"]
+[WhiteElo "1137"]
+[BlackElo "1229"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 1-0
+
+[White "Adversaire 155"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.01"]
+[TimeControl "300"]
+[WhiteElo "1199"]
+[BlackElo "1223"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 8. Qa6 e5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 156"]
+[Result "0-1"]
+[UTCDate "2026.11.02"]
+[TimeControl "300"]
+[WhiteElo "1236"]
+[BlackElo "1202"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 0-1
+
+[White "Adversaire 157"]
+[Black "Exemple"]
+[Result "1/2-1/2"]
+[UTCDate "2026.11.02"]
+[TimeControl "300"]
+[WhiteElo "1281"]
+[BlackElo "1243"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Bc4 d5 7. exd5 Bd6 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 158"]
+[Result "1-0"]
+[UTCDate "2026.11.02"]
+[TimeControl "300"]
+[WhiteElo "1234"]
+[BlackElo "1267"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 1-0
+
+[White "Exemple"]
+[Black "Adversaire 159"]
+[Result "1-0"]
+[UTCDate "2026.11.03"]
+[TimeControl "300"]
+[WhiteElo "1225"]
+[BlackElo "1129"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 160"]
+[Result "0-1"]
+[UTCDate "2026.11.03"]
+[TimeControl "300"]
+[WhiteElo "1236"]
+[BlackElo "1204"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 161"]
+[Result "1-0"]
+[UTCDate "2026.11.04"]
+[TimeControl "300"]
+[WhiteElo "1231"]
+[BlackElo "1132"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 1-0
+
+[White "Adversaire 162"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.04"]
+[TimeControl "300"]
+[WhiteElo "1198"]
+[BlackElo "1243"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 1-0
+
+[White "Exemple"]
+[Black "Adversaire 163"]
+[Result "0-1"]
+[UTCDate "2026.11.04"]
+[TimeControl "300"]
+[WhiteElo "1226"]
+[BlackElo "1243"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 8. cxd4 0-1
+
+[White "Adversaire 164"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.05"]
+[TimeControl "300"]
+[WhiteElo "1246"]
+[BlackElo "1243"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 165"]
+[Result "0-1"]
+[UTCDate "2026.11.05"]
+[TimeControl "300"]
+[WhiteElo "1245"]
+[BlackElo "1178"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 166"]
+[Result "0-1"]
+[UTCDate "2026.11.06"]
+[TimeControl "300"]
+[WhiteElo "1229"]
+[BlackElo "1196"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6 0-1
+
+[White "Exemple"]
+[Black "Adversaire 167"]
+[Result "1-0"]
+[UTCDate "2026.11.06"]
+[TimeControl "300"]
+[WhiteElo "1234"]
+[BlackElo "1149"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Nd5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 168"]
+[Result "0-1"]
+[UTCDate "2026.11.06"]
+[TimeControl "300"]
+[WhiteElo "1243"]
+[BlackElo "1254"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 0-1
+
+[White "Adversaire 169"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.11.07"]
+[TimeControl "300"]
+[WhiteElo "1195"]
+[BlackElo "1235"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 0-1
+
+[White "Adversaire 170"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.11.07"]
+[TimeControl "300"]
+[WhiteElo "1144"]
+[BlackElo "1231"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Bc4 d5 7. exd5 0-1
+
+[White "Adversaire 171"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.08"]
+[TimeControl "300"]
+[WhiteElo "1166"]
+[BlackElo "1235"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 Be7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 172"]
+[Result "0-1"]
+[UTCDate "2026.11.08"]
+[TimeControl "300"]
+[WhiteElo "1232"]
+[BlackElo "1294"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 cxd4 8. cxd4 Nge7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 173"]
+[Result "1-0"]
+[UTCDate "2026.11.08"]
+[TimeControl "300"]
+[WhiteElo "1240"]
+[BlackElo "1120"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 1-0
+
+[White "Exemple"]
+[Black "Adversaire 174"]
+[Result "0-1"]
+[UTCDate "2026.11.09"]
+[TimeControl "300"]
+[WhiteElo "1233"]
+[BlackElo "1250"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 0-1
+
+[White "Adversaire 175"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.09"]
+[TimeControl "300"]
+[WhiteElo "1264"]
+[BlackElo "1243"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 1-0
+
+[White "Exemple"]
+[Black "Adversaire 176"]
+[Result "1-0"]
+[UTCDate "2026.11.10"]
+[TimeControl "300"]
+[WhiteElo "1230"]
+[BlackElo "1121"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 1-0
+
+[White "Adversaire 177"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.10"]
+[TimeControl "300"]
+[WhiteElo "1196"]
+[BlackElo "1246"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 1-0
+
+[White "Exemple"]
+[Black "Adversaire 178"]
+[Result "1-0"]
+[UTCDate "2026.11.10"]
+[TimeControl "300"]
+[WhiteElo "1242"]
+[BlackElo "1277"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 1-0
+
+[White "Adversaire 179"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.11"]
+[TimeControl "300"]
+[WhiteElo "1135"]
+[BlackElo "1239"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O Be7 8. d3 O-O 1-0
+
+[White "Exemple"]
+[Black "Adversaire 180"]
+[Result "1-0"]
+[UTCDate "2026.11.11"]
+[TimeControl "300"]
+[WhiteElo "1240"]
+[BlackElo "1209"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 b5 6. f3 Nd7 7. h4 h5 8. Nh3 Bb7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 181"]
+[Result "1-0"]
+[UTCDate "2026.11.12"]
+[TimeControl "300"]
+[WhiteElo "1233"]
+[BlackElo "1265"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4 1-0
+
+[White "Adversaire 182"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.12"]
+[TimeControl "300"]
+[WhiteElo "1132"]
+[BlackElo "1243"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ 1-0
+
+[White "Adversaire 183"]
+[Black "Exemple"]
+[Result "1/2-1/2"]
+[UTCDate "2026.11.12"]
+[TimeControl "300"]
+[WhiteElo "1143"]
+[BlackElo "1249"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 8. Qa6 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 184"]
+[Result "1-0"]
+[UTCDate "2026.11.13"]
+[TimeControl "300"]
+[WhiteElo "1234"]
+[BlackElo "1227"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 1-0
+
+[White "Exemple"]
+[Black "Adversaire 185"]
+[Result "1-0"]
+[UTCDate "2026.11.13"]
+[TimeControl "300"]
+[WhiteElo "1245"]
+[BlackElo "1155"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 1-0
+
+[White "Adversaire 186"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.11.14"]
+[TimeControl "300"]
+[WhiteElo "1172"]
+[BlackElo "1236"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 Be7 8. Qxe5 0-1
+
+[White "Adversaire 187"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.11.14"]
+[TimeControl "300"]
+[WhiteElo "1290"]
+[BlackElo "1232"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 0-1
+
+[White "Adversaire 188"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.14"]
+[TimeControl "300"]
+[WhiteElo "1153"]
+[BlackElo "1251"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 1-0
+
+[White "Exemple"]
+[Black "Adversaire 189"]
+[Result "0-1"]
+[UTCDate "2026.11.15"]
+[TimeControl "300"]
+[WhiteElo "1249"]
+[BlackElo "1226"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4 7. Nbd2 0-1
+
+[White "Exemple"]
+[Black "Adversaire 190"]
+[Result "0-1"]
+[UTCDate "2026.11.15"]
+[TimeControl "300"]
+[WhiteElo "1240"]
+[BlackElo "1281"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Re1 d6 7. c3 Na5 8. Bb5 0-1
+
+[White "Exemple"]
+[Black "Adversaire 191"]
+[Result "0-1"]
+[UTCDate "2026.11.16"]
+[TimeControl "300"]
+[WhiteElo "1233"]
+[BlackElo "1264"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 0-1
+
+[White "Adversaire 192"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.11.16"]
+[TimeControl "300"]
+[WhiteElo "1231"]
+[BlackElo "1246"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 193"]
+[Result "1/2-1/2"]
+[UTCDate "2026.11.16"]
+[TimeControl "300"]
+[WhiteElo "1234"]
+[BlackElo "1142"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 194"]
+[Result "0-1"]
+[UTCDate "2026.11.17"]
+[TimeControl "300"]
+[WhiteElo "1234"]
+[BlackElo "1196"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8. Bb3 0-1
+
+[White "Adversaire 195"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.17"]
+[TimeControl "300"]
+[WhiteElo "1209"]
+[BlackElo "1243"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O Be7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 196"]
+[Result "0-1"]
+[UTCDate "2026.11.18"]
+[TimeControl "300"]
+[WhiteElo "1245"]
+[BlackElo "1146"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6 0-1
+
+[White "Adversaire 197"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.11.18"]
+[TimeControl "300"]
+[WhiteElo "1192"]
+[BlackElo "1237"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 0-1
+
+[White "Adversaire 198"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.18"]
+[TimeControl "300"]
+[WhiteElo "1150"]
+[BlackElo "1248"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Bc4 d5 7. exd5 Bd6 8. d4 1-0
+
+[White "Adversaire 199"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.19"]
+[TimeControl "300"]
+[WhiteElo "1188"]
+[BlackElo "1250"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Bd3 c5 7. c3 Nc6 1-0
+
+[White "Adversaire 200"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.19"]
+[TimeControl "300"]
+[WhiteElo "1218"]
+[BlackElo "1244"]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5 6. Qf3 Nc6 7. Qxc6+ Bd7 1-0
+
+[White "Exemple"]
+[Black "Adversaire 201"]
+[Result "1/2-1/2"]
+[UTCDate "2026.11.20"]
+[TimeControl "300"]
+[WhiteElo "1238"]
+[BlackElo "1155"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 202"]
+[Result "1-0"]
+[UTCDate "2026.11.20"]
+[TimeControl "300"]
+[WhiteElo "1242"]
+[BlackElo "1149"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 1-0
+
+[White "Exemple"]
+[Black "Adversaire 203"]
+[Result "0-1"]
+[UTCDate "2026.11.20"]
+[TimeControl "300"]
+[WhiteElo "1248"]
+[BlackElo "1229"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 0-1
+
+[White "Adversaire 204"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.11.21"]
+[TimeControl "300"]
+[WhiteElo "1149"]
+[BlackElo "1252"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 0-1
+
+[White "Exemple"]
+[Black "Adversaire 205"]
+[Result "1/2-1/2"]
+[UTCDate "2026.11.21"]
+[TimeControl "300"]
+[WhiteElo "1246"]
+[BlackElo "1155"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 1/2-1/2
+
+[White "Exemple"]
+[Black "Adversaire 206"]
+[Result "0-1"]
+[UTCDate "2026.11.22"]
+[TimeControl "300"]
+[WhiteElo "1250"]
+[BlackElo "1263"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 0-1
+
+[White "Adversaire 207"]
+[Black "Exemple"]
+[Result "1-0"]
+[UTCDate "2026.11.22"]
+[TimeControl "300"]
+[WhiteElo "1222"]
+[BlackElo "1250"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. e5 Ng8 5. Nf3 d6 6. d4 dxe5 7. Qe2 Be7 1-0
+
+[White "Adversaire 208"]
+[Black "Exemple"]
+[Result "0-1"]
+[UTCDate "2026.11.22"]
+[TimeControl "300"]
+[WhiteElo "1163"]
+[BlackElo "1242"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 0-1
+
+[White "Exemple"]
+[Black "Adversaire 209"]
+[Result "0-1"]
+[UTCDate "2026.11.23"]
+[TimeControl "300"]
+[WhiteElo "1253"]
+[BlackElo "1262"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6 0-1
+
+[White "Exemple"]
+[Black "Adversaire 210"]
+[Result "0-1"]
+[UTCDate "2026.11.23"]
+[TimeControl "300"]
+[WhiteElo "1240"]
+[BlackElo "1156"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 0-1
+
+[White "Exemple"]
+[Black "Adversaire 211"]
+[Result "1-0"]
+[UTCDate "2026.11.24"]
+[TimeControl "300"]
+[WhiteElo "1243"]
+[BlackElo "1124"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4 1-0
+
+[White "Exemple"]
+[Black "Adversaire 212"]
+[Result "0-1"]
+[UTCDate "2026.11.24"]
+[TimeControl "300"]
+[WhiteElo "1252"]
+[BlackElo "1283"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 0-1
+

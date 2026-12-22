@@ -19,6 +19,9 @@ enum DrillMode {
 /// Temps accordé par coup en mode réflexe.
 const reflexLimit = Duration(seconds: 3);
 
+/// Intervalle de révision à partir duquel un coup est considéré comme acquis.
+const masteredInterval = Duration(days: 7);
+
 /// Note FSRS d'une tentative.
 ///
 /// Raté, indice ou temps dépassé en réflexe : à revoir vite. En réflexe,
@@ -48,6 +51,14 @@ class DrillDeck {
       _cards[entryId] ?? fsrs.Card(cardId: entryId.hashCode, due: now.toUtc());
 
   bool isNew(String entryId) => !_cards.containsKey(entryId);
+
+  /// Un coup est acquis quand il est assez bien retenu pour que sa prochaine
+  /// révision tombe au moins [masteredInterval] après la dernière.
+  bool isMastered(String entryId) {
+    final card = _cards[entryId];
+    final last = card?.lastReview;
+    return card != null && last != null && card.due.difference(last) >= masteredInterval;
+  }
 
   /// Copie avec la révision de [entryId] notée [rating] à [now].
   DrillDeck rate(String entryId, fsrs.Rating rating, DateTime now) {
