@@ -33,7 +33,7 @@ class ExampleNotifier extends Notifier<bool> {
 
   /// Repart d'un exemple neuf à chaque ouverture.
   Future<void> open() async {
-    final pgn = await rootBundle.loadString('assets/example.pgn');
+    final pgn = await rootBundle.loadString('assets/example.pgn', cache: false);
     final dir = await _dir();
     if (dir.existsSync()) dir.deleteSync(recursive: true);
     Directory('${dir.path}/pgn').createSync(recursive: true);

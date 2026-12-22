@@ -3,7 +3,8 @@ import 'package:flutter/material.dart';
 /// Thème de l'appli : le vert de l'échiquier, des cartes plates et arrondies.
 ThemeData appTheme(Brightness brightness) {
   final scheme = ColorScheme.fromSeed(seedColor: const Color(0xFF3D6B4F), brightness: brightness);
-  final text = ThemeData(brightness: brightness).textTheme;
+  // Tailles explicites : le texte d'un `ThemeData` n'a pas encore les siennes.
+  final font = ThemeData(brightness: brightness).textTheme.titleLarge?.fontFamily;
   return ThemeData(
     colorScheme: scheme,
     scaffoldBackgroundColor: scheme.surface,
@@ -15,11 +16,18 @@ ThemeData appTheme(Brightness brightness) {
     appBarTheme: AppBarTheme(
       backgroundColor: scheme.surface,
       scrolledUnderElevation: 0,
-      titleTextStyle: text.titleLarge?.copyWith(color: scheme.onSurface, fontWeight: FontWeight.w700),
+      titleTextStyle: TextStyle(
+        fontFamily: font,
+        fontSize: 22,
+        fontWeight: FontWeight.w700,
+        color: scheme.onSurface,
+      ),
     ),
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: scheme.surfaceContainerLow,
-      labelTextStyle: WidgetStatePropertyAll(text.labelSmall?.copyWith(color: scheme.onSurface)),
+      labelTextStyle: WidgetStatePropertyAll(
+        TextStyle(fontFamily: font, fontSize: 11, fontWeight: FontWeight.w500, color: scheme.onSurface),
+      ),
     ),
   );
 }

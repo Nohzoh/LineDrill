@@ -19,6 +19,7 @@ class WelcomeScreen extends ConsumerStatefulWidget {
 class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
   late final _username = TextEditingController(text: widget.initialUsername);
   bool _busy = false;
+  bool _importing = false;
   double? _progress;
   String? _error;
 
@@ -39,7 +40,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     } catch (e) {
       if (mounted) setState(() => _error = e.toString());
     } finally {
-      if (mounted) setState(() => _busy = false);
+      if (mounted) setState(() => _busy = _importing = false);
     }
   }
 
@@ -50,6 +51,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
       return;
     }
     FocusScope.of(context).unfocus();
+    setState(() => _importing = true);
     await _run(() async {
       await ref.read(gamesProvider.notifier).sync(
         name,
@@ -106,7 +108,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                 FilledButton(
                   onPressed: _busy ? null : _import,
                   style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-                  child: Text(_busy ? 'Lecture de tes parties…' : 'Trouver mes points faibles'),
+                  child: Text(_importing ? 'Lecture de tes parties…' : 'Trouver mes points faibles'),
                 ),
                 if (_busy)
                   Padding(

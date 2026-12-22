@@ -140,6 +140,11 @@ void main() {
     await _settle(tester);
     expect(find.byType(WelcomeScreen), findsOneWidget);
     expect(scheduler.scheduled, isNull);
+
+    // Rouvert, l'exemple repart de zéro.
+    await tester.tap(find.text('Voir un exemple sans compte'));
+    await _settle(tester);
+    expect(find.text('Prépare ton répertoire'), findsOneWidget);
   });
 
   /// Une vraie partie importée et trois coups de référence.
