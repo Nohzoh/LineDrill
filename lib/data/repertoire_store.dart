@@ -71,12 +71,17 @@ class RepertoireStore {
   Future<void> _settingsQueue = Future.value();
 
   /// Remplace la clé [key] des réglages par [value].
-  Future<void> updateSetting(String key, Object? value) {
+  Future<void> updateSetting(String key, Object? value) =>
+      _writeSettings(() => {..._readSettings(), key: value});
+
+  /// Remplace tous les réglages, à la restauration d'une sauvegarde.
+  Future<void> replaceSettings(Map<String, Object?> settings) => _writeSettings(() => settings);
+
+  Future<void> _writeSettings(Map<String, Object?> Function() next) {
     final write = _settingsQueue.then((_) async {
       await root.create(recursive: true);
-      final next = {..._readSettings(), key: value};
       final tmp = File('${_settingsFile.path}.tmp');
-      await tmp.writeAsString(jsonEncode(next));
+      await tmp.writeAsString(jsonEncode(next()));
       await tmp.rename(_settingsFile.path);
     });
     _settingsQueue = write.catchError((Object _) {});

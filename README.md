@@ -15,9 +15,11 @@ Au premier lancement, un exemple avec des parties fictives permet d'essayer sans
 
 Des rappels d'entraînement existent, désactivés par défaut : seulement après une absence, seulement s'il y a des coups à revoir, et trois au plus. Tout se passe sur le téléphone.
 
+Les réglages permettent de sauvegarder parties, répertoire et révisions dans un fichier, et de les reprendre sur un autre téléphone.
+
 ## Stack
 
-Flutter · `chessground` · `dartchess` · `multistockfish` (Stockfish 19) · `fsrs` · `flutter_local_notifications` · `http` · Riverpod · stockage local en fichiers.
+Flutter · `chessground` · `dartchess` · `multistockfish` (Stockfish 19) · `fsrs` · `flutter_local_notifications` · `file_picker` · `http` · Riverpod · stockage local en fichiers.
 
 ## Statut
 

@@ -8,6 +8,7 @@ import '../app/board_style.dart';
 import '../app/providers.dart';
 import '../app/reminders.dart';
 import '../core/reminders.dart';
+import 'backup_actions.dart';
 import 'drill_screen.dart';
 import 'format.dart';
 
@@ -94,6 +95,10 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           ),
           const SizedBox(height: 16),
           FilledButton(onPressed: _save, child: const Text('Enregistrer')),
+          if (!ref.watch(exampleProvider)) ...[
+            const SizedBox(height: 32),
+            const _BackupSection(),
+          ],
         ],
       ),
     );
@@ -143,6 +148,41 @@ class _RemindersSection extends ConsumerWidget {
             },
           ),
         ],
+      ],
+    );
+  }
+}
+
+/// Sauvegarde dans un fichier, et reprise d'une sauvegarde.
+class _BackupSection extends ConsumerWidget {
+  const _BackupSection();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text('Sauvegarde', style: Theme.of(context).textTheme.titleMedium),
+        const SizedBox(height: 8),
+        const Text(
+          'Un fichier avec tes parties, ton répertoire, tes révisions et tes réglages, '
+          'pour changer de téléphone sans rien perdre. Le jeton Lichess n\'y est pas.',
+        ),
+        const SizedBox(height: 12),
+        Wrap(
+          spacing: 12,
+          runSpacing: 4,
+          children: [
+            FilledButton.tonal(
+              onPressed: () => saveBackup(context, ref),
+              child: const Text('Sauvegarder'),
+            ),
+            OutlinedButton(
+              onPressed: () => restoreBackup(context, ref),
+              child: const Text('Restaurer'),
+            ),
+          ],
+        ),
       ],
     );
   }

@@ -17,6 +17,7 @@ Appli Android Flutter d'entraînement aux ouvertures d'échecs, basée sur les p
 | Réseau | `http` |
 | Répétition espacée | FSRS (paquet `fsrs`) |
 | État | Riverpod |
+| Choix de fichier | `file_picker` (sauvegarde) |
 | Rappels | `flutter_local_notifications` 22 (la 23 exige le SDK Android 37), alarmes inexactes : pas de permission d'alarme exacte |
 
 ## Données Chess.com
@@ -71,6 +72,12 @@ Appli Android Flutter d'entraînement aux ouvertures d'échecs, basée sur les p
 - Rappels : `planReminders` (`lib/core/reminders.dart`, Dart pur) calcule à l'avance les rappels d'une absence, car les dates de révision sont déjà connues. `lib/app/reminders.dart` les programme. Recalculés à l'ouverture, à la mise en arrière-plan et à chaque changement de réglage (clé `reminders`).
 - Règles à garder : désactivés par défaut, proposés une seule fois après une première séance, au moins 3 coups à revoir, 3 rappels au plus puis silence, jamais la réponse dans le texte, jamais en mode exemple. Pas de série de jours à ne pas casser ni de message culpabilisant.
 
+## Sauvegarde
+
+- Un seul fichier JSON (`Backup`, `lib/data/backup.dart`) : PGN bruts, répertoire, révisions, réglages. Jamais le jeton Lichess. Le champ `format` ne dépend pas du nom de l'appli : une sauvegarde se reprend dans une autre installation, même renommée. Monter `_version` si un champ change de sens.
+- `Backup.decode` vérifie tout le fichier avant que `restore` ne remplace quoi que ce soit. Un nouveau fichier de données doit y être ajouté, sauf si c'est un cache.
+- `lib/app/backup.dart` : choix du fichier (`file_picker`, à remplacer en test par `backupFilesProvider`) et rechargement. Les rappels repris redemandent l'autorisation Android. Accès : Réglages, et « Reprendre une sauvegarde » au premier lancement.
+
 ## Données de référence (octobre 2026, pseudo Lappeau)
 
 Pour valider les jalons 1 et 2 : 1 322 parties, toutes en bullet 1+0, score global 50,6 % (Blancs 48,5 %, Noirs 52,6 %).
@@ -91,7 +98,7 @@ Lignes faibles attendues :
 - `lib/core/` : modèle et logique pure (`game_record`, `pgn_import`, `opening_tree`, `weak_lines`, `repertoire`).
 - `lib/data/` : client Chess.com, stockage des PGN, service d'import, client explorateur Lichess, stockage du répertoire et du jeton.
 - `lib/app/providers.dart` : providers Riverpod. `lib/app/board_style.dart` : apparence de l'échiquier (par défaut vert + pièces Staunty, proche de Chess.com ; jeux de pièces libres de chessground uniquement, ne pas copier les pièces propriétaires de Chess.com), stockée dans `settings.json` (clé `board`). Couleur et niveau de la partie corrigée : `playSetupProvider`, clé `play`.
-- `lib/ui/` : `welcome_screen` (premier lancement), `home_shell` (filtres + onglets Accueil / Arbre / Points faibles / Répertoire / Jouer), `home_view` (accueil), `theme`, `play_view` (partie corrigée), `builder_screen` (préparation automatique), `explanation_view` (explications partagées), `tree_view` (étoile = coup de référence), `weak_lines_view`, `repertoire_view`, `explorer_sheet`, `games_sheet` (parties d'une ligne, liens Chess.com), `import_screen`, `settings_screen`.
+- `lib/ui/` : `welcome_screen` (premier lancement), `home_shell` (filtres + onglets Accueil / Arbre / Points faibles / Répertoire / Jouer), `home_view` (accueil), `theme`, `play_view` (partie corrigée), `builder_screen` (préparation automatique), `explanation_view` (explications partagées), `tree_view` (étoile = coup de référence), `weak_lines_view`, `repertoire_view`, `explorer_sheet`, `games_sheet` (parties d'une ligne, liens Chess.com), `import_screen`, `settings_screen`, `backup_actions` (sauvegarder, restaurer).
 - Tests widget : remplacer `reminderSchedulerProvider` si le test active les rappels ; attendre avec des `pump` et non `pumpAndSettle` tant qu'un indicateur de chargement tourne (`test/welcome_test.dart`). Le dossier de l'appli est remplacé par un dossier temporaire (`appDirProvider`) ; laisser finir les entrées-sorties avec `tester.runAsync` avant `pumpAndSettle`. Ne pas attendre une méthode de notifier qui fait `await future` à l'intérieur de `runAsync` (blocage) : la lancer avec `unawaited` puis faire avancer les zones.
 - Test sur données réelles : `LINEDRILL_REF_PGN=chemin/du/pgn flutter test` (ignoré sinon). L'arbre fusionne les transpositions, donc certains comptes dépassent ceux du tableau ci-dessus (ex. Noirs 4.d4 c6 : 30 parties, 42 %).
 

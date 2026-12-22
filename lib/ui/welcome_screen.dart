@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/board_style.dart';
 import '../app/providers.dart';
+import 'backup_actions.dart';
 
 /// Premier lancement : à quoi sert l'appli, puis le pseudo ou l'exemple.
 class WelcomeScreen extends ConsumerStatefulWidget {
@@ -122,6 +123,11 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                       onPressed: () => _run(ref.read(exampleProvider.notifier).open),
                       child: const Text('Voir un exemple sans compte'),
                     ),
+                  ),
+                if (!_busy)
+                  TextButton(
+                    onPressed: () => restoreBackup(context, ref),
+                    child: const Text('Reprendre une sauvegarde'),
                   ),
                 const SizedBox(height: 16),
                 Text(
